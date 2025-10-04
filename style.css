@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+
+    padding: 0 ;
+    box-sizing: border-box;
+}
+body 
+{
+    font-family:  'segoe UI',Tahoma,Geneva, Verdana, sans-serif;
+    background: linear-gradient(100deg, #32bbff, #ef2877, #d7d7d7);
+    color: #333;
+    padding: 100px;
+    text-align: center;
+}
+.container{
+background: #e7dede;
+border: 2px solid #ff1da8;
+border-radius: 15px;
+
+box-shadow: 0 10px 25px rgba (0,0,0,0.2);
+max-width: 500px;
+margin: auto;
+padding: 30px;
+animation:  fadeIn 2s ease-in-out;
+}
+
+h2,h2{
+    color: #125121;
+    margin-bottom: 20px;
+}
+input [type="text"],
+input [type="passaword"],
+input [type="number"]{
+    width:90%;
+    padding: 10px 0;
+    margin:10px 0;
+    border: 1px solid #b53b3b;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+button{
+    background: #ff4e50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin: 8px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0, 2);
+}
+
+button:hover{
+    background: #e60000;
+    transform: scale(1.05);
+}
+/* Table Styling */
+table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+  background: #1efb22;
+  border: 1px solid #060505;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #ffcccc;
+  text-align: center;
+}
+
+th {
+  background-color: #c61bf1;
+  color: #080606;
+}
+
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .atm-container {
+    width: 90%;
+    padding: 20px;
+  }
+
+  input, button {
+    width: 100%;
+  }
+}
+
